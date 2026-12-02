@@ -31,7 +31,3 @@ Emircom is a business application containing project management and HRMS-related
 - Excel
 - Chrome DevTools
 - Selenium Java
-- Cypress
-
-## Portfolio Note
-This repository contains QA documentation prepared for portfolio demonstration. Sample scenarios should not be represented as confirmed production defects.
