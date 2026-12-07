@@ -1,0 +1,29 @@
+Test Case ID,Module,Test Type,Test Scenario,Expected Result
+ISOP-001,Planning Initiation,Positive,Initiate CAPEX planning from Not Started state,Planning cycle starts and status changes to In Progress
+ISOP-002,Planning Initiation,Positive,Initiate OPEX planning from Not Started state,OPEX planning form opens and successful submission updates status
+ISOP-003,Request Revision,Negative,Confirm revision request without required dates,Required-field validation is shown and plan status is unchanged
+ISOP-004,Request Revision,Positive,Submit revision request with dates notes and evidence,Revision request is recorded and plan status is updated
+ISOP-005,Request Revision,Negative,Cancel revision request after entering data,Modal closes without saving changes
+ISOP-006,Send for Approval,Functional,Open Send for Approval choice modal,Send Now and external tracking choices are displayed with no default selection
+ISOP-007,Send via Portal,Negative,Send approval email with invalid recipient address,Email is not sent and recipient validation is displayed
+ISOP-008,Send via Portal,Negative,Send approval email without required OPEX/CAPEX attachments,Submission is blocked and required attachment errors are shown
+ISOP-009,Send via Portal,Positive,Send email with valid recipients subject message and attachments,Email is sent plan moves to Approval and activity is logged
+ISOP-010,External Email Tracking,Boundary,Select a future date for external email record,Future date is rejected
+ISOP-011,External Email Tracking,Positive,Record previously sent email with valid date and attachments,Plan moves to Approval and no email is triggered
+ISOP-012,Approved Projects,Functional,Open Approved Projects without selecting department tab,All Departments is selected by default
+ISOP-013,Approved Projects,Functional,Select SSE SIC IAM and GRC tabs,Only projects for selected department are displayed
+ISOP-014,Approved Projects,Functional,Search and sort/filter applicable columns,Rows update according to search sort and filter criteria
+ISOP-015,Activity Log,Functional,Expand an activity entry,Latest activity appears first and details are available
+ISOP-016,Activity Log,Functional,Switch between All Meetings Department Review Finance Review and Revisions,Only matching activity types are displayed
+ISOP-017,Project Phases,Functional,Expand and collapse project phase cards,Card and tab views switch without losing data
+ISOP-018,Milestones,Functional,Add milestone and associate tasks,Milestone is linked to correct phase and task completion updates milestone status
+ISOP-019,Kanban Tasks,Functional,Drag task between status columns,Task status saves and is reflected across task views
+ISOP-020,Project Documents,Positive,Upload valid project document,Document appears with name type size uploader date and approval status
+ISOP-021,Project Documents,Functional,Search download and delete a document,Search filters by name download retrieves selected file and delete requires confirmation
+ISOP-022,Project Meetings,Positive,Schedule one-time meeting with mandatory details,Meeting is saved and displayed with date time attendees and platform
+ISOP-023,Project Meetings,Negative,Submit meeting with missing mandatory fields or end time before start time,Validation blocks invalid meeting submission
+ISOP-024,Project Meetings,Functional,Create recurring meeting and edit one occurrence or future series,Selected recurrence scope is applied correctly
+ISOP-025,Roles & Permissions,Negative,Create role with empty or duplicate name,Role is not created and validation is displayed
+ISOP-026,Roles & Permissions,Functional,Change permissions and navigate away without Save Changes,Unsaved changes are not applied
+ISOP-027,User Management,Functional,Search users by name/email and apply sector/department filters,User list updates according to search and selected filters
+ISOP-028,User Management,Positive,Deactivate active user after confirmation,Status becomes Inactive login is blocked and active sessions are terminated
