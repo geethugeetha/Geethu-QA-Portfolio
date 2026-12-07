@@ -1,0 +1,9 @@
+Requirement ID,Requirement / Feature,Mapped Test Case IDs
+TH-REQ-01,Therapist registration and validations,TH-001; TH-002; TH-003; TH-004; TH-005
+TH-REQ-02,Email verification,TH-006
+TH-REQ-03,Therapist login,TH-007
+TH-REQ-04,Identity verification and uploads,TH-008; TH-009
+TH-REQ-05,Qualifications and clinical resume,TH-010; TH-011
+TH-REQ-06,Profile updates and phone change,TH-012; TH-013; TH-014
+TH-REQ-07,Directory and discovery,TH-015; TH-016
+TH-REQ-08,Verification status and access control,TH-017; TH-018
