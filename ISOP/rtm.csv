@@ -1,0 +1,12 @@
+Requirement ID,Module,Mapped Test Case IDs
+ISOP-REQ-01,Planning Initiation,ISOP-001; ISOP-002
+ISOP-REQ-02,Request Revision,ISOP-003; ISOP-004; ISOP-005
+ISOP-REQ-03,Send for Approval,ISOP-006; ISOP-007; ISOP-008; ISOP-009; ISOP-010; ISOP-011
+ISOP-REQ-04,Approved Projects,ISOP-012; ISOP-013; ISOP-014
+ISOP-REQ-05,Activity Log,ISOP-015; ISOP-016
+ISOP-REQ-06,Project Phases and Milestones,ISOP-017; ISOP-018
+ISOP-REQ-07,Kanban Tasks,ISOP-019
+ISOP-REQ-08,Project Documents,ISOP-020; ISOP-021
+ISOP-REQ-09,Project Meetings,ISOP-022; ISOP-023; ISOP-024
+ISOP-REQ-10,Roles and Permissions,ISOP-025; ISOP-026
+ISOP-REQ-11,User Management,ISOP-027; ISOP-028
