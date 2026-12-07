@@ -1,0 +1,19 @@
+Test Case ID,Module,Test Type,Test Scenario,Expected Result
+TH-001,Therapist Registration,Positive,Register with valid mandatory details,Account is created and verification email is sent
+TH-002,Therapist Registration,Negative,Submit registration with required fields empty,Required-field validations are displayed and account is not created
+TH-003,Therapist Registration,Negative,Register using an email already associated with an account,Duplicate email is rejected with a clear message
+TH-004,Therapist Registration,Boundary,Enter DOB for a person under 18,Registration is blocked by the age restriction
+TH-005,Therapist Registration,Negative,Enter password shorter than 8 characters or without letters and numbers,Password policy validation is displayed
+TH-006,Email Verification,E2E,Open valid email verification link in Chrome and Firefox,Verification completes consistently in supported browsers
+TH-007,Therapist Login,Positive,Log in using valid registered credentials,User is authenticated and redirected to therapist portal
+TH-008,Identity Verification,Negative,Enter ten zeroes in India phone number field,Number is rejected as invalid rather than showing an incorrect length message
+TH-009,Identity Verification,Boundary,Upload zero-byte file or unsupported file type,Invalid file is rejected and no empty or unsupported document is saved
+TH-010,Qualifications,Positive,Upload valid qualification certificate,File is accepted and displayed in qualifications section
+TH-011,Clinical Resume,Positive,Upload valid clinical resume,Resume is uploaded and shown with correct file metadata
+TH-012,Profile,Positive,Update editable profile fields and save,Updated values persist after refresh
+TH-013,Profile Phone Change,E2E,Change phone number using supported verification flow,New number is verified and saved; old number is no longer current
+TH-014,Profile Phone Change,Negative,Attempt update with invalid number or incorrect OTP,Update is blocked and existing verified number remains unchanged
+TH-015,Therapist Directory,Functional,Search therapist by name and apply filters,Directory results match search and filter criteria
+TH-016,Discover Therapist,Functional,Browse therapist cards and carousel,Cards load with relevant details and carousel navigation works
+TH-017,Verification Status,Functional,Check Pending Review Draft Rejected and Verified states,Correct status and permitted actions are shown
+TH-018,Profile,Security,Attempt to access another therapist profile by changing record identifier,Access is restricted to authorized data
