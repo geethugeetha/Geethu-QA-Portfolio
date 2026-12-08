@@ -1,0 +1,68 @@
+# Telehealings QA — Selenium Java + TestNG + Cucumber BDD (Portfolio Starter)
+
+**Status: Demo-framework implementation only.** This project uses an intentionally fictional, local registration HTML fixture. It does **not** automate, access, or establish passing tests on the real Telehealings system. All real-app steps are deliberately marked pending. The `PASS` statuses in the separate manual test-case CSV come from user-supplied documentation, **not** these automation runs.
+
+## Project technologies
+
+Java 17, Selenium WebDriver 4.54.0, TestNG 7.12.0, Cucumber JVM 8.1.0, Maven Surefire 3.6.1, Chrome/Chromium, Page Object Model, screenshot-on-failure, Cucumber HTML/JSON reports and GitHub Actions.
+
+## Run locally (Windows / macOS / Linux)
+
+1. Install JDK 17+ and Maven 3.9+, plus Google Chrome or Chromium. Verify `java -version` and `mvn -version`.
+2. Clone: `git clone https://github.com/geethugeetha/Geethu-QA-Portfolio.git`
+3. Enter: `cd Geethu-QA-Portfolio/Telehealings/automation-selenium-bdd`
+4. Run demo: `mvn clean test`
+5. Open report: `target/cucumber-report.html` in your browser.
+
+Headed local execution: `mvn clean test -Dheadless=false`.
+
+The default Maven profile selects **@demo** scenarios only. To run real-app scenarios *after implementing them*: `mvn test -Dtags=@real`. **Do not run @real yet**; these scenarios throw `PendingException` intentionally. Headless mode is recommended for GitHub Actions.
+
+## What is automated (demo only)
+
+| Manual test ID | Automated demo behavior |
+|---|---|
+| TH-FN-001 | Valid registration accepted |
+| TH-FN-002 | Required-field errors |
+| TH-FN-003 | Invalid email rejected |
+| TH-FN-004 | Duplicate email rejected |
+| TH-FN-006 | Underage registration rejected |
+
+The demo is only a coding and design demonstration: it cannot serve as validation of the real system.
+
+## How to convert to real Telehealings testing
+
+1. Get explicit permission to use a QA/staging environment, along with sanitized test accounts and safe test data. Never use real patient data.
+2. Confirm the current user stories and registration page route.
+3. Replace the **demo-only** selectors in `RegistrationPage.java` with actual stable locators, ideally `data-testid` attributes, or make a separate `RealRegistrationPage`.
+4. Change the `@real` feature and `RealAppPendingSteps` to open the approved `TEST_BASE_URL` and exercise the real application. Put URLs and secrets in environment variables, not Git.
+5. Assert actual expected messages based on requirements. Include cleanup of created test accounts, and never test real payments or messages.
+6. Once real scenarios are implemented, run them in an approved isolated environment, store actual reports in secure storage and publish only redacted summaries.
+
+## Structure
+
+```
+src/test/java/com/geethu/qa/
+  core/DriverFactory.java
+  pages/RegistrationPage.java
+  hooks/Hooks.java
+  steps/RegistrationSteps.java
+  steps/RealAppPendingSteps.java
+  runner/RunCucumberTest.java
+src/test/resources/
+  features/registration-demo.feature
+  features/real-app-pending.feature
+  demo/registration.html
+```
+
+## Reporting & CI
+
+Run demo in GitHub Actions via the repository-level workflow. It uploads HTML and JSON reports as workflow artifacts, even on failure. Failed Selenium scenarios attach a screenshot to the Cucumber report. Do not publish screenshots containing private client/patient information.
+
+### Interview explanation
+
+> "I designed a Java Selenium BDD framework using Cucumber feature files, TestNG runner, POM, explicit waits, screenshots on failures, Maven and CI. The repository includes five runnable scenarios on a local practice fixture mapped to my Telehealings QA scenarios. Actual application integration remains pending staging access and verified locators."
+
+## Safety and provenance
+
+No proprietary app source, credentials, patient records, or internal URLs are included. The demo intentionally uses `example.test` email addresses.
