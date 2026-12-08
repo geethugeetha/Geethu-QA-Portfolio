@@ -1,9 +1,17 @@
-Requirement ID,Requirement / Feature,Mapped Test Case IDs
-TH-REQ-01,Therapist registration and validations,TH-001; TH-002; TH-003; TH-004; TH-005
-TH-REQ-02,Email verification,TH-006
-TH-REQ-03,Therapist login,TH-007
-TH-REQ-04,Identity verification and uploads,TH-008; TH-009
-TH-REQ-05,Qualifications and clinical resume,TH-010; TH-011
-TH-REQ-06,Profile updates and phone change,TH-012; TH-013; TH-014
-TH-REQ-07,Directory and discovery,TH-015; TH-016
-TH-REQ-08,Verification status and access control,TH-017; TH-018
+Requirement ID,Requirement / Feature,Mapped Test Case IDs,Test Case Count,Coverage,Source
+TH-REQ-01,Registration and input validation,TH-FN-001; TH-FN-002; TH-FN-003; TH-FN-004; TH-FN-006; TH-ED-001; TH-ED-002; TH-REG-001,8,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-02,Identity verification and document uploads,TH-FN-005; TH-ED-003; TH-ED-004; TH-ED-005; TH-E2E-001; TH-REG-002,6,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-03,Therapist profile updates,TH-FN-007; TH-REG-003,2,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-04,Therapist availability and time formats,TH-FN-008; TH-FN-009; TH-ED-006; TH-ED-007; TH-E2E-002; TH-REG-004,6,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-05,Vacation management and conflicts,TH-FN-010; TH-ED-008; TH-E2E-003,3,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-06,Calendar sessions and time blocking,TH-FN-011; TH-FN-012; TH-ED-009; TH-ED-010; TH-REG-005,5,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-07,Client session booking and scheduling limits,TH-FN-013; TH-FN-014; TH-ED-011; TH-ED-012; TH-ED-013; TH-E2E-004; TH-REG-006,7,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-08,"Session listing, joining and permitted time window",TH-FN-015; TH-FN-016; TH-ED-014; TH-ED-015; TH-ED-016; TH-ED-017; TH-E2E-005; TH-REG-007,8,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-09,Session completion and lifecycle status,TH-E2E-006,1,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-10,Therapist-client messaging and attachments,TH-FN-017; TH-FN-018; TH-ED-018; TH-ED-019; TH-E2E-007; TH-REG-008,6,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-11,Content creation and upload,TH-FN-019; TH-ED-020; TH-E2E-008; TH-REG-009,4,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-12,Coupons and booking offers,TH-FN-020; TH-ED-021; TH-E2E-009,3,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-13,Admin client directory filters,TH-FN-021; TH-FN-022; TH-ED-022; TH-ED-023; TH-E2E-010,5,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-14,Admin therapist directory and filter regression,TH-FN-023; TH-REG-010,2,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-15,OTP verification and error handling,TH-ED-024; TH-ED-025; TH-ED-026; TH-REG-011,4,Mapped to supplied test-case suite,Telehealings test-cases.csv
+TH-REQ-16,iOS profile-image loading and navigation,TH-ED-027; TH-REG-012,2,Mapped to supplied test-case suite,Telehealings test-cases.csv
