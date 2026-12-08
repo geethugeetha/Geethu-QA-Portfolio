@@ -1,2 +1,0 @@
-Bug ID,Module,Title,Actual Result,Expected Result,Severity,Reference
-TH-BUG-001,Therapist Verification - Identity,Phone validation,India phone field shows a length error for ten zeroes (0000000000),Reject as invalid number using a validity or format message rather than a length error,High,Discussed defect; no external tracker ID supplied
