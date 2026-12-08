@@ -66,3 +66,24 @@ Run demo in GitHub Actions via the repository-level workflow. It uploads HTML an
 ## Safety and provenance
 
 No proprietary app source, credentials, patient records, or internal URLs are included. The demo intentionally uses `example.test` email addresses.
+
+
+## Expanded workflow practice suite
+
+The second local fixture (`src/test/resources/demo/workflows.html`) adds **13 extra BDD scenarios** covering availability, overlapping slots, invalid time ranges, calendar block/undo, booking, session join-window logic, messaging and coupons. Along with the original five registration cases, there are **18 runnable demo scenarios** mapped to manual test case IDs. These are **fictional practice workflows only**, not live Telehealings validation.
+
+The practice join-window example assumes a 60-minute session and models availability from 10 minutes before start until 10 minutes after end. Confirm actual duration and current business rules before any real-app automation.
+
+### Configuring a real QA/staging environment
+
+`TestEnvironment.java` reads `TEST_BASE_URL`, `ALLOW_REAL_APP_TESTS=true`, `TEST_QA_USER` and `TEST_QA_PASSWORD` from environment variables. This class does **not** connect to the real system on its own. Real-app steps are intentionally pending until valid selectors, authorized credentials, acceptance criteria and safe cleanup rules are supplied. Never commit real user credentials, internal service URLs or patient data.
+
+### Next implementation order
+
+1. Authorized staging registration and login with stable locators
+2. Therapist verification and upload validation
+3. Availability, vacation, calendar blocking
+4. Client booking and session window
+5. Messaging, content, coupons and admin filtering
+6. Regression features and sanitized evidence collection
+
