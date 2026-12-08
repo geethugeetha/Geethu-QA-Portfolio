@@ -87,3 +87,25 @@ The practice join-window example assumes a 60-minute session and models availabi
 5. Messaging, content, coupons and admin filtering
 6. Regression features and sanitized evidence collection
 
+
+
+## Live therapist sign-in URL — read-only smoke testing
+
+Provided page: `https://therapist.telehealings.com/en/therapist/signIn`.
+
+A **separate read-only smoke scenario** is available in `src/test/resources/features/real-signin-smoke.feature`, with `RealTherapistSignInPage` and `RealSignInSmokeSteps`. This only opens the public sign-in screen and verifies route/content; it **does not authenticate**, inspect private data, or submit requests other than visiting the page.
+
+**Important:** This appears to be a live production URL. Run Selenium against it only with permission from the application owner. Prefer a separate authorized staging/QA environment. The public sign-in page could not be inspected in the working environment, so actual email/password/button locators are **not known**, and authenticated scenarios remain unimplemented.
+
+Once permission is confirmed, on PowerShell use:
+
+```powershell
+$env:TEST_BASE_URL = "https://therapist.telehealings.com/en/therapist/signIn"
+$env:ALLOW_REAL_APP_TESTS = "true"
+mvn clean test "-Dtags=@readonly" "-Dheadless=false"
+```
+
+That command runs only the read-only smoke feature, not the deliberately pending `@real @pending` feature. Do not commit secrets; unset environment variables after use. For an authorized staging application, replace `TEST_BASE_URL` with its approved sign-in URL.
+
+Before implementing real login/registration, collect a *sanitized screenshot or element attributes* (stable `data-testid`/id/name for username, password, submit, and error areas) plus current acceptance criteria and approved test account; never share a real password or OTP in chat.
+
