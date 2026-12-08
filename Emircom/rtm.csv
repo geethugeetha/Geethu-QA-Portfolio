@@ -1,2 +1,44 @@
-Requirement/Module ID,Source,Mapping
-EM-RTM-001,Emircom 1 Test Cases.xlsx,All 48 worksheets; source worksheet and row references retained in extracted dataset
+Requirement Group ID,Feature / Module,Mapped Test Case IDs,Test Case Count,Source,Coverage Status,Execution Evidence
+EM-REQ-001,Admin - Employee,EM-PORT-034; EM-PORT-035; EM-PORT-036,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-002,Assets,EM-PORT-037; EM-PORT-038; EM-PORT-039,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-003,Bulk Attendance,EM-PORT-025; EM-PORT-026; EM-PORT-027,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-004,Bulletin Board - User,EM-PORT-010; EM-PORT-011; EM-PORT-012,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-005,Email Signature / Company,EM-ES-040; EM-ES-041; EM-ES-042,3,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-006,Email Signature / Contact - Email,EM-ES-022; EM-ES-023; EM-ES-024; EM-ES-025; EM-ES-026; EM-ES-027,6,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-007,Email Signature / Contact - Mobile,EM-ES-028; EM-ES-029; EM-ES-030; EM-ES-031; EM-ES-032; EM-ES-033; EM-ES-034,7,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-008,Email Signature / Email Signature,EM-ES-009; EM-ES-049,2,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-009,Email Signature / Live Preview,EM-ES-068; EM-ES-069; EM-ES-080; EM-ES-081; EM-ES-082; EM-ES-083; EM-ES-084; EM-ES-085; EM-ES-086; EM-ES-087,10,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-010,Email Signature / MDM Synchronization,EM-ES-058; EM-ES-059; EM-ES-060; EM-ES-061; EM-ES-062,5,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-011,Email Signature / Navigation & Access,EM-ES-001; EM-ES-002; EM-ES-003; EM-ES-004; EM-ES-073; EM-ES-075; EM-ES-077; EM-ES-078; EM-ES-079,9,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-012,Email Signature / Office Address,EM-ES-050; EM-ES-051; EM-ES-052,3,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-013,Email Signature / Office Fax,EM-ES-056; EM-ES-057,2,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-014,Email Signature / Office Locations,EM-ES-043; EM-ES-044; EM-ES-045; EM-ES-046; EM-ES-047; EM-ES-048,6,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-015,Email Signature / Office Phone,EM-ES-053; EM-ES-054; EM-ES-055,3,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-016,Email Signature / Page UI & Tabs,EM-ES-005; EM-ES-006; EM-ES-007; EM-ES-008,4,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-017,Email Signature / Personal Details - Designation,EM-ES-018; EM-ES-019; EM-ES-020; EM-ES-021,4,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-018,Email Signature / Personal Details - Name,EM-ES-010; EM-ES-011; EM-ES-012; EM-ES-013; EM-ES-014; EM-ES-015; EM-ES-016; EM-ES-017,8,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-019,Email Signature / Signature Generation,EM-ES-063; EM-ES-064; EM-ES-065; EM-ES-066; EM-ES-067,5,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-020,Email Signature / Social Links,EM-ES-072; EM-ES-074; EM-ES-076,3,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-021,Email Signature / Social Tab,EM-ES-070; EM-ES-071,2,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-022,Email Signature / Website,EM-ES-035; EM-ES-036; EM-ES-037; EM-ES-038; EM-ES-039,5,Email Signature CSV,Mapped within curated test suite,Not independently verified
+EM-REQ-023,Employee - BulkUpload,EM-PORT-043; EM-PORT-044; EM-PORT-045,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-024,Employee Advance Loan,EM-PORT-049; EM-PORT-050; EM-PORT-051,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-025,Employee Training Request,EM-PORT-055; EM-PORT-056; EM-PORT-057,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-026,Expense Claim Request,EM-PORT-046; EM-PORT-047; EM-PORT-048,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-027,Expense claim summary report ch,EM-PORT-019; EM-PORT-020; EM-PORT-021,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-028,ExpenseClaim BulkAproval Change,EM-PORT-007; EM-PORT-008; EM-PORT-009,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-029,Fixed  Asset Purchase,EM-PORT-073; EM-PORT-074; EM-PORT-075,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-030,HRMS Email in Activity,EM-PORT-004; EM-PORT-005; EM-PORT-006,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-031,LOGIN,EM-PORT-022; EM-PORT-023; EM-PORT-024,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-032,Leave Request,EM-PORT-064; EM-PORT-065; EM-PORT-066,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-033,Multiple Outdoor duty claims,EM-PORT-013; EM-PORT-014; EM-PORT-015,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-034,News and Announcement - Change,EM-PORT-016; EM-PORT-017; EM-PORT-018,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-035,OT Claim,EM-PORT-061; EM-PORT-062; EM-PORT-063,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-036,Outdoor Duty,EM-PORT-052; EM-PORT-053; EM-PORT-054,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-037,PO Logger Request,EM-PORT-076; EM-PORT-077; EM-PORT-078,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-038,Planned Training Request,EM-PORT-070; EM-PORT-071; EM-PORT-072,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-039,Policies & guidelines,EM-PORT-028; EM-PORT-029; EM-PORT-030,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-040,Site settings,EM-PORT-031; EM-PORT-032; EM-PORT-033,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-041,Travel Request,EM-PORT-067; EM-PORT-068; EM-PORT-069,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-042,User Roles,EM-PORT-040; EM-PORT-041; EM-PORT-042,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
+EM-REQ-043,Voluntary Resignation,EM-PORT-058; EM-PORT-059; EM-PORT-060,3,Emircom 1 workbook / curated portfolio,Mapped within curated test suite,Not independently verified
