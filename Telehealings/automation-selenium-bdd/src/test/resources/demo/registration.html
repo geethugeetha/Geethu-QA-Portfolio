@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>QA Practice Fixture | Registration</title>
+<style>body{font:16px system-ui;background:#0d1828;color:#edf5ff;max-width:560px;margin:70px auto;padding:20px}label{display:block;margin-top:18px}input{display:block;width:100%;box-sizing:border-box;padding:12px;margin-top:5px}button{background:#2c9dcd;border:0;color:white;padding:12px 24px;margin-top:25px;cursor:pointer}#feedback{margin-top:20px;font-weight:bold}</style>
+</head>
+<body><h1>Registration — local QA demo</h1>
+<p>Fictional test fixture. Not the Telehealings production or staging application.</p>
+<form id="form" novalidate>
+<label>Full name <input id="name" type="text"></label>
+<label>Email <input id="email" type="text"></label>
+<label>Date of birth (YYYY-MM-DD) <input id="dob" type="text"></label>
+<button id="register" type="submit">Register</button>
+</form>
+<p id="feedback" role="status"></p>
+<script>
+document.getElementById('form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const dob = document.getElementById('dob').value.trim();
+  const out = document.getElementById('feedback');
+  let message;
+  if (!name || !email || !dob) message = 'Name, email and date of birth are required';
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) message = 'Enter a valid email address';
+  else if (email.toLowerCase() === 'existing@example.test') message = 'Email already registered';
+  else {
+    const birth = new Date(dob + 'T00:00:00Z');
+    const today = new Date();
+    const limit = new Date(Date.UTC(today.getUTCFullYear() - 18, today.getUTCMonth(), today.getUTCDate()));
+    if (Number.isNaN(birth.getTime())) message = 'Enter a valid date of birth';
+    else if (birth > limit) message = 'Therapist must be at least 18 years old';
+    else message = 'Registration successful';
+  }
+  out.textContent = message;
+});
+</script></body></html>
