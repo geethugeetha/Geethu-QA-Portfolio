@@ -13,3 +13,10 @@ All 48 source worksheets are represented in the source workbook. Areas include H
 - test-plan.md – test approach based on the workbook
 
 The workbook is the source of truth. Missing expected results or detailed defect descriptions are not inferred.
+
+## Curated QA portfolio test cases
+
+- [Browse 78 representative test cases across 26 Emircom modules](test-cases.html)
+- [Download portfolio test case CSV](test-cases.csv)
+
+These cases were curated and anonymized from the user-supplied multi-sheet Emircom test workbook, rather than publishing the full employer workbook. They cover HRMS activity notifications, employee management, bulk approvals, attendance, OT, expense claims, travel and more. Some expected results were supplied in the source; others are portfolio interpretations and are labeled for requirement confirmation. **No test execution or personal authorship claim is made for individual rows**, and original tracker identifiers and assignee names have been omitted.
