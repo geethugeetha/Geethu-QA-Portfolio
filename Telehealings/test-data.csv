@@ -1,0 +1,11 @@
+Data ID,Field,Valid Test Data,Invalid / Boundary Test Data
+TD-001,Email,therapist@example.com,therapist.com
+TD-002,Password,Valid configured password,Empty / invalid password
+TD-003,Date of Birth,Valid date for age 18+,Date indicating age below 18
+TD-004,Government ID,PDF/JPG/PNG up to 5 MB,Unsupported file / above 5 MB
+TD-005,Availability,09:00–17:00,17:00–09:00
+TD-006,Booking Date,Date within permitted 14-day range,Date outside permitted range
+TD-007,Session Time,Within allowed join window,Before and after allowed window
+TD-008,OTP,"Valid, unexpired OTP",Incorrect / expired OTP
+TD-009,Coupon,Active valid coupon,Expired / invalid coupon
+TD-010,Attachment,Supported file format,Unsupported format / oversized file
