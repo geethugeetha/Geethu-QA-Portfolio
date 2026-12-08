@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.env
+*.log
+*.png
+*.mp4
+!src/test/resources/demo/
