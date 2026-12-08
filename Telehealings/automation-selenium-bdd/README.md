@@ -4,7 +4,7 @@
 
 ## Project technologies
 
-Java 17, Selenium WebDriver 4.54.0, TestNG 7.12.0, Cucumber JVM 8.1.0, Maven Surefire 3.6.1, Chrome/Chromium, Page Object Model, screenshot-on-failure, Cucumber HTML/JSON reports and GitHub Actions.
+Java 17, Selenium WebDriver 4.54.0, TestNG 7.12.0, Cucumber JVM 8.0.3, Maven Surefire 3.6.1, Chrome/Chromium, Page Object Model, screenshot-on-failure, Cucumber HTML/JSON reports and GitHub Actions.
 
 ## Run locally (Windows / macOS / Linux)
 
