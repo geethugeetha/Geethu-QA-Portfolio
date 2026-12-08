@@ -1,2 +1,3 @@
-Register ID,Source,Description
-See source workbook,Emircom 1 Test Cases.xlsx,The workbook contains recorded failed results and bug references; detailed defect descriptions should be taken from the linked tracker rather than inferred.
+Register ID,Module,Source,Defect Title,Expected Result,Actual Result,Severity,Status,Evidence,Verification Notes
+EM-DEF-STATUS-001,Email Signature,Emircom 1 Test Cases (Email Signature).csv,No verified Email Signature defects provided,,,,Not recorded,,Source file contained test scenarios and expected results but no populated execution result or bug ID
+EM-DEF-STATUS-002,Other Emircom modules,Emircom 1 Test Cases workbook,Original workbook may contain defects requiring tracker verification,,,,Awaiting verified records,,Detailed defect descriptions must be taken from confirmed source records rather than inferred from test cases
