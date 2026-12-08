@@ -22,52 +22,52 @@ TH-FN-020,Functional,Coupons,Verify valid coupon code is applied,Valid coupon ex
 TH-FN-021,Functional,Admin Client List,Verify admin can filter clients by active status,Admin logged in,Select Active filter,Only active clients are displayed,High,Major,PASS
 TH-FN-022,Functional,Admin Client List,Verify therapist filter works correctly,Admin logged in,Select a therapist filter,Matching clients are displayed,High,Major,PASS
 TH-FN-023,Functional,Admin Therapist List,Verify admin can view therapist records,Admin logged in,Open therapist list,Therapist records are displayed,Medium,Major,PASS
-TH-ED-001,Negative and Edge,Registration,Verify registration with empty mandatory fields,,Submit registration without required fields,Validation messages appear,High,Major,PASS
-TH-ED-002,Negative and Edge,Registration,Verify registration with invalid email characters,,Enter malformed email,Registration is rejected,High,Major,PASS
-TH-ED-003,Negative and Edge,Verification,Verify upload of unsupported file format,,Upload unsupported file,File is rejected with clear message,High,Major,PASS
-TH-ED-004,Negative and Edge,Verification,Verify upload exceeding 5 MB,,Upload file larger than 5 MB,File is rejected,High,Major,PASS
-TH-ED-005,Negative and Edge,Verification,Verify upload at exactly 5 MB,,Upload file of exactly 5 MB,File is accepted if the limit is inclusive,Medium,Major,PASS
-TH-ED-006,Negative and Edge,Availability,Verify overlapping availability slots,,Add two overlapping slots,System prevents or clearly handles overlap,High,Major,PASS
-TH-ED-007,Negative and Edge,Availability,Verify availability with end time before start time,,Enter invalid time range,Validation prevents saving,High,Major,PASS
-TH-ED-008,Negative and Edge,Availability,Verify vacation overlapping a booked session,,Add vacation over an existing booking,Conflict is identified and handled,High,Critical,PASS
-TH-ED-009,Negative and Edge,Calendar,Verify blocking an already booked session,,Attempt to block booked time,System prevents conflicting action,High,Critical,PASS
-TH-ED-010,Negative and Edge,Calendar,Verify undo block-time action,,Block a slot and select undo,Original availability is restored,Medium,Major,PASS
-TH-ED-011,Negative and Edge,Booking,Verify booking an unavailable slot,,Select unavailable time,Booking is prevented,High,Critical,PASS
-TH-ED-012,Negative and Edge,Booking,Verify two clients booking the same slot,,Attempt simultaneous booking,Only one valid booking is confirmed,High,Critical,PASS
-TH-ED-013,Negative and Edge,Booking,Verify booking after hold timer expires,,Continue booking and wait beyond 10 minutes,Expired hold is released,High,Major,PASS
-TH-ED-014,Negative and Edge,Sessions,Verify Join Session before permitted window,,Open session more than 10 minutes before start,Join action remains unavailable,High,Major,PASS
-TH-ED-015,Negative and Edge,Sessions,Verify Join Session after permitted window,,Open session more than 10 minutes after end,Join action is unavailable,High,Major,PASS
-TH-ED-016,Negative and Edge,Sessions,Verify repeated Join Session clicks,,Click Join Session repeatedly,Duplicate sessions or calls are not created,High,Critical,PASS
-TH-ED-017,Negative and Edge,Sessions,Verify session behavior after network disconnection,,Disconnect network during session,User receives appropriate recovery or error handling,High,Major,PASS
-TH-ED-018,Negative and Edge,Messaging,Verify sending an empty message,,Send message without text or attachment,Empty message is prevented,Medium,Minor,PASS
-TH-ED-019,Negative and Edge,Messaging,Verify unsupported attachment upload,,Upload unsupported file type,File is rejected,Medium,Major,PASS
-TH-ED-020,Negative and Edge,Content,Verify content upload above size limit,,Upload file larger than allowed limit,Upload is rejected with a clear message,Medium,Major,PASS
-TH-ED-021,Negative and Edge,Coupons,Verify applying an expired coupon,,Enter expired coupon code,Coupon is rejected,Medium,Major,PASS
-TH-ED-022,Negative and Edge,Admin Client List,Verify filter with no matching records,,Apply filter with no matching clients,Appropriate empty-state message appears,Medium,Minor,PASS
-TH-ED-023,Negative and Edge,Admin Client List,Verify multiple filters together,,Apply active and therapist filters,Only records matching both filters appear,High,Major,PASS
-TH-ED-024,Negative and Edge,OTP,Verify OTP submission with incorrect code,,Enter incorrect OTP,Verification fails with appropriate message,High,Major,PASS
-TH-ED-025,Negative and Edge,OTP,Verify expired OTP submission,,Enter expired OTP,Expired OTP is rejected,High,Major,PASS
-TH-ED-026,Negative and Edge,OTP,Verify repeated incorrect OTP attempts,,Submit incorrect OTP repeatedly,Appropriate attempt limit or security handling is applied,High,Critical,PASS
-TH-ED-027,Negative and Edge,iOS App,Verify profile image loading when network is unavailable,,Disconnect network and open profile,App handles failure without crashing,High,Major,PASS
-TH-E2E-001,End-to-End,,Verify complete therapist registration and verification,,"Register therapist, complete profile and upload verification documents",Therapist completes registration and verification workflow,High,Critical,PASS
-TH-E2E-002,End-to-End,,Verify availability setup and calendar synchronization,,"Configure availability, add recurring breaks and open calendar",Calendar reflects configured availability correctly,High,Major,PASS
-TH-E2E-003,End-to-End,,Verify vacation creation and booking availability,,Add vacation and attempt booking during vacation,Vacation dates are unavailable for new bookings,High,Critical,PASS
-TH-E2E-004,End-to-End,,Verify complete client session booking,,"Select therapist, date and available time, then confirm",Booking is created and reflected in therapist sessions,High,Critical,PASS
-TH-E2E-005,End-to-End,,Verify complete therapist session joining workflow,,Open upcoming session within allowed time and join,Therapist enters the session successfully,High,Critical,PASS
-TH-E2E-006,End-to-End,,Verify session status after completion,,"Join session, complete call and review session record",Correct final session status is displayed,High,Critical,PASS
-TH-E2E-007,End-to-End,,Verify therapist-client communication workflow,,"Open client conversation, send message and attach file",Message and attachment are visible in conversation,Medium,Major,PASS
-TH-E2E-008,End-to-End,,Verify complete content creation workflow,,"Create content, upload attachment and save",Content is saved and displayed correctly,Medium,Major,PASS
-TH-E2E-009,End-to-End,,Verify booking with a valid coupon,,"Select session, apply coupon and confirm booking",Discount is correctly applied to booking,High,Major,PASS
-TH-E2E-010,End-to-End,,Verify admin client filtering workflow,,"Login as admin, filter active clients and select therapist",Correct filtered client records are displayed,High,Major,PASS
-TH-REG-001,Regression,Registration,,,,Registration continues to work,High,,PASS
-TH-REG-002,Regression,Verification,,,,Supported documents upload correctly,High,,PASS
-TH-REG-003,Regression,Profile,,,,Updated profile information is retained,Medium,,PASS
-TH-REG-004,Regression,Availability,,,,Availability is saved correctly,High,,PASS
-TH-REG-005,Regression,Calendar,,,,Calendar displays correct dates and sessions,High,,PASS
-TH-REG-006,Regression,Booking,,,,Booking flow works without conflicts,High,,PASS
-TH-REG-007,Regression,Sessions,,,,Join button follows configured time window,High,,PASS
-TH-REG-008,Regression,Messaging,,,,Messages are delivered correctly,Medium,,PASS
-TH-REG-009,Regression,Content,,,,Content is saved and accessible,Medium,,PASS
-TH-REG-010,Regression,Admin,,,,Filters return correct records,High,,PASS
-TH-REG-011,Regression,OTP,,,,Valid OTP works and invalid OTP is rejected,High,,PASS
-TH-REG-012,Regression,iOS,,,,App loads profile and navigates without crashing,High,,PASS
+TH-ED-001,Negative and Edge,Registration,Verify registration with empty mandatory fields,Submit registration without required fields,Validation messages appear,High,Major,PASS
+TH-ED-002,Negative and Edge,Registration,Verify registration with invalid email characters,Enter malformed email,Registration is rejected,High,Major,PASS
+TH-ED-003,Negative and Edge,Verification,Verify upload of unsupported file format,Upload unsupported file,File is rejected with clear message,High,Major,PASS
+TH-ED-004,Negative and Edge,Verification,Verify upload exceeding 5 MB,Upload file larger than 5 MB,File is rejected,High,Major,PASS
+TH-ED-005,Negative and Edge,Verification,Verify upload at exactly 5 MB,Upload file of exactly 5 MB,File is accepted if the limit is inclusive,Medium,Major,PASS
+TH-ED-006,Negative and Edge,Availability,Verify overlapping availability slots,Add two overlapping slots,System prevents or clearly handles overlap,High,Major,PASS
+TH-ED-007,Negative and Edge,Availability,Verify availability with end time before start time,Enter invalid time range,Validation prevents saving,High,Major,PASS
+TH-ED-008,Negative and Edge,Availability,Verify vacation overlapping a booked session,Add vacation over an existing booking,Conflict is identified and handled,High,Critical,PASS
+TH-ED-009,Negative and Edge,Calendar,Verify blocking an already booked session,Attempt to block booked time,System prevents conflicting action,High,Critical,PASS
+TH-ED-010,Negative and Edge,Calendar,Verify undo block-time action,Block a slot and select undo,Original availability is restored,Medium,Major,PASS
+TH-ED-011,Negative and Edge,Booking,Verify booking an unavailable slot,Select unavailable time,Booking is prevented,High,Critical,PASS
+TH-ED-012,Negative and Edge,Booking,Verify two clients booking the same slot,Attempt simultaneous booking,Only one valid booking is confirmed,High,Critical,PASS
+TH-ED-013,Negative and Edge,Booking,Verify booking after hold timer expires,Continue booking and wait beyond 10 minutes,Expired hold is released,High,Major,PASS
+TH-ED-014,Negative and Edge,Sessions,Verify Join Session before permitted window,Open session more than 10 minutes before start,Join action remains unavailable,High,Major,PASS
+TH-ED-015,Negative and Edge,Sessions,Verify Join Session after permitted window,Open session more than 10 minutes after end,Join action is unavailable,High,Major,PASS
+TH-ED-016,Negative and Edge,Sessions,Verify repeated Join Session clicks,Click Join Session repeatedly,Duplicate sessions or calls are not created,High,Critical,PASS
+TH-ED-017,Negative and Edge,Sessions,Verify session behavior after network disconnection,Disconnect network during session,User receives appropriate recovery or error handling,High,Major,PASS
+TH-ED-018,Negative and Edge,Messaging,Verify sending an empty message,Send message without text or attachment,Empty message is prevented,Medium,Minor,PASS
+TH-ED-019,Negative and Edge,Messaging,Verify unsupported attachment upload,Upload unsupported file type,File is rejected,Medium,Major,PASS
+TH-ED-020,Negative and Edge,Content,Verify content upload above size limit,Upload file larger than allowed limit,Upload is rejected with a clear message,Medium,Major,PASS
+TH-ED-021,Negative and Edge,Coupons,Verify applying an expired coupon,Enter expired coupon code,Coupon is rejected,Medium,Major,PASS
+TH-ED-022,Negative and Edge,Admin Client List,Verify filter with no matching records,Apply filter with no matching clients,Appropriate empty-state message appears,Medium,Minor,PASS
+TH-ED-023,Negative and Edge,Admin Client List,Verify multiple filters together,Apply active and therapist filters,Only records matching both filters appear,High,Major,PASS
+TH-ED-024,Negative and Edge,OTP,Verify OTP submission with incorrect code,Enter incorrect OTP,Verification fails with appropriate message,High,Major,PASS
+TH-ED-025,Negative and Edge,OTP,Verify expired OTP submission,Enter expired OTP,Expired OTP is rejected,High,Major,PASS
+TH-ED-026,Negative and Edge,OTP,Verify repeated incorrect OTP attempts,Submit incorrect OTP repeatedly,Appropriate attempt limit or security handling is applied,High,Critical,PASS
+TH-ED-027,Negative and Edge,iOS App,Verify profile image loading when network is unavailable,Disconnect network and open profile,App handles failure without crashing,High,Major,PASS
+TH-E2E-001,End-to-End,Therapist Registration,"Register therapist, complete profile and upload verification documents",Therapist completes registration and verification workflow,High,Critical,PASS
+TH-E2E-002,End-to-End,Availability,"Configure availability, add recurring breaks and open calendar",Calendar reflects configured availability correctly,High,Major,PASS
+TH-E2E-003,End-to-End,Vacation,Add vacation and attempt booking during vacation,Vacation dates are unavailable for new bookings,High,Critical,PASS
+TH-E2E-004,End-to-End,Client Booking,"Select therapist, date and available time, then confirm",Booking is created and reflected in therapist sessions,High,Critical,PASS
+TH-E2E-005,End-to-End,Session Join,Open upcoming session within allowed time and join,Therapist enters the session successfully,High,Critical,PASS
+TH-E2E-006,End-to-End,Session Completion,"Join session, complete call and review session record",Correct final session status is displayed,High,Critical,PASS
+TH-E2E-007,End-to-End,Messaging,"Open client conversation, send message and attach file",Message and attachment are visible in conversation,Medium,Major,PASS
+TH-E2E-008,End-to-End,Content,"Create content, upload attachment and save",Content is saved and displayed correctly,Medium,Major,PASS
+TH-E2E-009,End-to-End,Coupons,"Select session, apply coupon and confirm booking",Discount is correctly applied to booking,High,Major,PASS
+TH-E2E-010,End-to-End,Admin,"Login as admin, filter active clients and select therapist",Correct filtered client records are displayed,High,Major,PASS
+TH-REG-001,Regression,Registration,Verify existing registration flow after changes,High,PASS
+TH-REG-002,Regression,Verification,Verify document upload after changes,High,PASS
+TH-REG-003,Regression,Profile,Verify profile updates after changes,Medium,PASS
+TH-REG-004,Regression,Availability,Verify availability and recurring breaks after changes,High,PASS
+TH-REG-005,Regression,Calendar,Verify calendar navigation after changes,High,PASS
+TH-REG-006,Regression,Booking,Verify booking and slot availability after changes,High,PASS
+TH-REG-007,Regression,Sessions,Verify Join Session time-window logic after changes,High,PASS
+TH-REG-008,Regression,Messaging,Verify message delivery after changes,Medium,PASS
+TH-REG-009,Regression,Content,Verify content upload after changes,Medium,PASS
+TH-REG-010,Regression,Admin,Verify client and therapist filters after changes,High,PASS
+TH-REG-011,Regression,OTP,Verify OTP verification after changes,High,PASS
+TH-REG-012,Regression,iOS,Verify profile image and navigation after changes,High,PASS
