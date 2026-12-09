@@ -12,3 +12,10 @@ Planning Initiation, Request Revision, Send for Approval (portal and external em
 - source-requirements-extract.md – searchable extraction of the supplied requirements document
 
 Scenarios are designed from documented acceptance criteria; execution status is not asserted unless supported by recorded test evidence.
+
+## Illustrative sample defect reports
+
+- [Browse ISOP sample bug reports](sample-bug-reports.html) — eight **hypothetical** examples, with repro steps, expected outcomes, and proposed severities mapped to existing ISOP test-case IDs.
+- [Read Markdown defect report templates](sample-bug-reports.md).
+
+**Evidence status:** These are portfolio writing samples only, **not observed or executed defects**. The empty `bug-report-register.csv` remains reserved for genuinely verified issues.
