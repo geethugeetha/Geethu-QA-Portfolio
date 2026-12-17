@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /FR 4 0 R /FB 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6769 >>
+stream
+BT /FB 18 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 808.0 Tm (GEETHU BHASURAN) Tj ET
+BT /FB 9.3 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 791.0 Tm (SOFTWARE QA ENGINEER | MANUAL & AUTOMATION TESTING) Tj ET
+BT /FR 8 Tf 0.400 0.440 0.490 rg 1 0 0 1 32.0 775.0 Tm (Kazhakootam, Trivandrum, Kerala, India | +91 97452 05304 | geethu.b.g.4194@gmail.com) Tj ET
+BT /FR 8 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 763.0 Tm (QA Portfolio | LinkedIn) Tj ET
+BT /FB 8.7 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 745.0 Tm (PROFESSIONAL PROFILE) Tj ET
+0.780 0.820 0.850 RG .5 w 32 741.0 m 563.28 741.0 l S
+BT /FR 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 730.0 Tm (Software QA Engineer with 3+ years of experience testing web and mobile applications in healthcare, HRMS, logistics and e-commerce.) Tj ET
+BT /FR 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 719.6 Tm (Turns requirements into clear test scenarios, runs end-to-end and regression cycles, and works with developers to get defects fixed) Tj ET
+BT /FR 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 709.2 Tm (fast. Hands-on with Selenium \(Java, TestNG, Cucumber BDD, POM\), basic Cypress UI automation, and REST API testing in Postman. Designed) Tj ET
+BT /FR 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 698.8 Tm (and executed 700+ test cases and reported 150+ defects.) Tj ET
+BT /FB 8.7 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 683.4 Tm (CORE SKILLS) Tj ET
+0.780 0.820 0.850 RG .5 w 32 679.4 m 563.28 679.4 l S
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 668.4 Tm (\225 Manual & Mobile Testing: Functional, Regression, Smoke, Sanity, End-to-End, Exploratory, UI, Cross-Browser, UAT, Android and iOS) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 658.7 Tm (\225 Test Design & Management: Test Plans, Test Scenarios, Test Cases, RTM, Negative & Boundary Testing, Defect Life Cycle, SDLC, STLC) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 648.9 Tm (\225 Automation \(basic hands-on\): Selenium WebDriver \(Java\), TestNG, Cucumber BDD, Page Object Model, Maven, Cypress) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 639.2 Tm (\225 API & Database: REST API Testing, Postman, Basic SQL) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 629.4 Tm (\225 Tools & Process: Jira, Zoho BugTracker, Git/GitHub, MS Excel, Google Sheets, Agile Scrum) Tj ET
+BT /FB 8.7 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 614.7 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.780 0.820 0.850 RG .5 w 32 610.7 m 563.28 610.7 l S
+BT /FB 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 599.7 Tm (Software Tester | MAV-S Innovations \(2025 - Present\)) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 588.7 Tm (\225 Test web and mobile healthcare and HRMS products end to end, covering functional, regression, smoke and sanity cycles.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 578.9 Tm (\225 Cover full Telehealings therapist and client journeys: availability, session booking, joining sessions, messaging and content management.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 569.2 Tm (\225 Turn SRS/BRD documents and acceptance criteria into positive, negative, boundary and UI test scenarios.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 559.4 Tm (\225 Log reproducible defects in Jira, verify fixes, and run Selenium \(Java, TestNG, POM\) checks on stable flows.) Tj ET
+BT /FB 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 547.7 Tm (Software QA Analyst | Fegno Technologies \(2023 - 2025\)) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 536.7 Tm (\225 Wrote and executed requirement-based test cases for logistics and e-commerce web and mobile applications.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 526.9 Tm (\225 Validated booking, tracking, payment and notification workflows, and verified backend data with Postman API checks.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 517.2 Tm (\225 Ran regression, smoke, sanity, cross-browser and UI testing to keep every release stable.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 507.4 Tm (\225 Tracked defects in Jira and worked with developers and analysts in Agile sprints.) Tj ET
+BT /FB 8.1 Tf 0.130 0.180 0.240 rg 1 0 0 1 32.0 495.7 Tm (Software Developer | Reflections Info Systems \(2018 - 2019\)) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 484.7 Tm (\225 Developed PHP and Laravel web application features, building a developer's view of application architecture and delivery.) Tj ET
+BT /FB 8.7 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 469.9 Tm (SELECTED PROJECTS) Tj ET
+0.780 0.820 0.850 RG .5 w 32 465.9 m 563.28 465.9 l S
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 454.9 Tm (\225 Telehealings \(Healthcare, web & mobile\): End-to-end, edge-case and regression testing of the therapist portal and client app; Selenium) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 445.2 Tm (Java BDD framework on GitHub.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 435.4 Tm (\225 EMIRCOM \(HRMS\): Functional and regression testing of HRMS modules, test cases and RTM, Jira defect reporting, basic Selenium + Cucumber) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 425.7 Tm (automation.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 415.9 Tm (\225 ISOP \(Enterprise application\): Basic web UI automation with Cypress to validate key application functionality.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 406.2 Tm (\225 Truckbookers \(Logistics\): Tested booking, tracking, payment and notification flows; validated service responses with Postman.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 396.4 Tm (\225 Shopprix \(E-commerce\): Designed test scenarios and ran functional and UI validation of e-commerce workflows.) Tj ET
+BT /FB 8.7 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 381.7 Tm (KEY ACHIEVEMENTS) Tj ET
+0.780 0.820 0.850 RG .5 w 32 377.7 m 563.28 377.7 l S
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 366.7 Tm (\225 Designed and executed 700+ test cases and reported 150+ defects across two major projects.) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 356.9 Tm (\225 Introduced a standardized defect-reporting format, giving developers clearer bug reports and improving team collaboration.) Tj ET
+BT /FB 8.7 Tf 0.080 0.200 0.340 rg 1 0 0 1 32.0 342.2 Tm (EDUCATION & CERTIFICATION) Tj ET
+0.780 0.820 0.850 RG .5 w 32 338.2 m 563.28 338.2 l S
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 327.2 Tm (\225 MCA | Amal Jyothi College of Engineering, Kanjirappally, Kottayam | 2016 - 2018) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 317.4 Tm (\225 BCA | Mahatma Gandhi University, Kottayam | 2011 - 2014) Tj ET
+BT /FR 7.85 Tf 0.130 0.180 0.240 rg 1 0 0 1 39.0 307.7 Tm (\225 Certification in Software Testing | Techmasters, Trivandrum) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7276
+%%EOF
